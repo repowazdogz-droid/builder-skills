@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+vendor/
+.pnp
+.pnp.js
+
+# Secrets — never commit these
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+credentials
+credentials.json
+secrets.json
+service-account*.json
+*.credentials
+id_rsa
+id_rsa.pub
+
+# Build output
+dist/
+build/
+.next/
+out/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# OS junk
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+desktop.ini
